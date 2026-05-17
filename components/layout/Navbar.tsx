@@ -3,7 +3,8 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { ShoppingCart, Heart, Search, Menu, X, ChevronDown, Leaf } from "lucide-react";
+import Image from "next/image";
+import { ShoppingCart, Heart, Search, Menu, X, ChevronDown } from "lucide-react";
 import { useStore } from "@/store/useStore";
 
 const navLinks = [
@@ -59,8 +60,14 @@ export default function Navbar() {
           <div className="flex items-center justify-between h-16">
             {/* Logo */}
             <Link href="/" className="flex items-center gap-2 group">
-              <div className="w-8 h-8 bg-forest-DEFAULT rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
-                <Leaf size={16} className="text-cream-DEFAULT" />
+              <div className="w-9 h-9 rounded-full overflow-hidden flex-shrink-0 group-hover:scale-110 transition-transform shadow-sm">
+                <Image
+                  src="/logo-pittu.jpg"
+                  alt="Pittu's Healthy Foods"
+                  width={36}
+                  height={36}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div>
                 <span className="font-heading font-bold text-lg text-forest-DEFAULT leading-tight block">

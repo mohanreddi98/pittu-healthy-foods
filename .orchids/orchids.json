@@ -1,0 +1,7 @@
+{
+  "startupCommands": [
+    "npm install --legacy-peer-deps; npm run dev"
+  ],
+  "projectId": "83165424-c0ce-4566-ae4e-80a34bd19412",
+  "templateId": "any"
+}
