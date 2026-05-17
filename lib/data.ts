@@ -1,3 +1,25 @@
+export type Product = {
+  id: string;
+  name: string;
+  slug: string;
+  category: string;
+  price: number;
+  originalPrice: number;
+  weight: string;
+  rating: number;
+  reviews: number;
+  badge: string | null;
+  badgeColor: string | null;
+  description: string;
+  benefits: string[];
+  healthGoals: string[];
+  tags: string[];
+  image: string;
+  bgColor: string;
+  inStock: boolean;
+  featured: boolean;
+};
+
 export const CATEGORIES = [
   { id: "superfoods", name: "Superfoods", icon: "🌟", color: "#1F4D36", description: "Nature's most potent nutrients" },
   { id: "protein", name: "Protein Foods", icon: "💪", color: "#2D6B4A", description: "Build and repair with quality protein" },
